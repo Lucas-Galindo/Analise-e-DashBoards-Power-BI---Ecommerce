@@ -1,0 +1,37 @@
+# # Perguntas para fazer analise # #
+
+- Tentar usar os estilos diferentes de gráfico para variar
+
+Clientes
+Quantos clientes temos?
+Qual o estado com maior numero de clientes?
+Qual cidade tem maior numero de clientes?
+
+Pedidos
+Quantos pedidos foram gerados?
+Quais épocas e estados tiveram maiores números de compras?
+Quais formas de pagamento mais foram utilizadas?
+
+Vendedor
+Quantos vendedores temos?
+Qual a média de vendas por vendedor (média geral, considerando outliers)
+Como esta concentrado a divisão de vendedores pelo mundo/brasil? Quero uma média por estado.
+Qual vendedor esta mais presente nos pedido (quais são os maiores vendedores)?
+ 
+
+Produtos
+Quantos produtos temos cadastrados?
+Quais produtos e/ou categorias mais giram? 
+Qual produto(id) com maior preço?
+Qual foi a variação média de preços por categoria?
+
+Faturamento/financeiro
+Quanto foi faturado?
+Quanto foi o lucro?
+Mostre os custos de operação
+Qual segmento trouxe maior volume?
+Qual estado trouxe maior volume?
+
+Outros
+Qual foi a nota média por categoria?
+Fale quais operações ainda estão "correndo" e quantas estão entregues
